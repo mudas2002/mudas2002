@@ -1,5 +1,5 @@
-# 💫 About Me:
-🚀 Actively Exploring: MERN stack, DBMS, Database design, advanced docker and Kubernetes techniques, IaC.<br>🤝 Looking to Collaborate: If it’s about Software Development, DevOps tools or Cloud-Native projects, count me in!<br>
+# About Me:
+Actively Exploring: MERN stack, DBMS, Database design, advanced docker and Kubernetes techniques, IaC.<br>🤝 Looking to Collaborate: If it’s about Software Development, DevOps tools or Cloud-Native projects, count me in!<br>
 
 
 ## 🌐 Socials:
